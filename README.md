@@ -6,7 +6,6 @@ Here, I document my journey of solving vulnerable machines on platforms like Try
 
 ## 📂 Structure
 - **TryHackMe/**: Writeups for THM rooms categorized by difficulty.
-- **HackTheBox/**: Writeups for HTB machines categorized by OS.
 
 ## 🎯 Purpose
 This repository serves as my personal knowledge base and a portfolio to demonstrate my practical penetration testing skills, methodology, and report writing abilities.
